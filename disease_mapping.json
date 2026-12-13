@@ -1,0 +1,18 @@
+{
+  "Pepper__bell___Bacterial_spot": "PATHOLOGICAL",
+  "Pepper__bell___healthy": "OPTIMAL",
+  "PlantVillage": "STRESSED",
+  "Potato___Early_blight": "PATHOLOGICAL",
+  "Potato___Late_blight": "PATHOLOGICAL",
+  "Potato___healthy": "OPTIMAL",
+  "Tomato_Bacterial_spot": "PATHOLOGICAL",
+  "Tomato_Early_blight": "PATHOLOGICAL",
+  "Tomato_Late_blight": "PATHOLOGICAL",
+  "Tomato_Leaf_Mold": "PATHOLOGICAL",
+  "Tomato_Septoria_leaf_spot": "PATHOLOGICAL",
+  "Tomato_Spider_mites_Two_spotted_spider_mite": "PATHOLOGICAL",
+  "Tomato__Target_Spot": "PATHOLOGICAL",
+  "Tomato__Tomato_YellowLeaf__Curl_Virus": "PATHOLOGICAL",
+  "Tomato__Tomato_mosaic_virus": "PATHOLOGICAL",
+  "Tomato_healthy": "OPTIMAL"
+}
